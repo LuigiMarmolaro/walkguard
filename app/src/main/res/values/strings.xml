@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WalkGuard</string>
+    <string name="start_guidance">Start guidance</string>
+    <string name="stop_guidance">Stop guidance</string>
+    <string name="status_idle">Guidance stopped</string>
+    <string name="status_running">Guidance running</string>
+    <string name="camera_permission_needed">WalkGuard needs the camera to detect people ahead of you. Please allow camera access.</string>
+    <string name="model_missing">Detection model not found. The app cannot start. Please reinstall.</string>
+</resources>

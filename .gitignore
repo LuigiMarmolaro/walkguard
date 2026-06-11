@@ -1,0 +1,15 @@
+# Gradle
+.gradle/
+build/
+.kotlin/
+
+# Android Studio / IDE
+local.properties
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# Model export workspace (venv, weights, intermediates)
+model-export/
